@@ -1,67 +1,44 @@
-# RedLine Roleplay 🚀
+# RedLine Roleplay
 
-Welkom bij de officiële GitHub-organisatie van **RedLine Roleplay**.
----
+De officiële GitHub-organisatie van RedLine Roleplay, een Nederlandse FiveM-community met een focus op kwaliteit, eigen systemen en langdurige roleplay.
 
-## 🏙️ Over RedLineRP
+Binnen deze organisatie ontwikkelen en onderhouden we de resources, infrastructuur en communitytools van RedLine.
 
-**RedLine Roleplay** is een Nederlandse FiveM roleplay-community waarin kwaliteit, unieke systemen en langdurige roleplay centraal staan.
+## Development
 
-Onze development bestaat onder andere uit:
+Ons developmentteam werkt onder andere aan:
 
-- Custom ESX resources
-- Politie- en ambulancesystemen
-- Staff- en administratiesystemen
-- Jobs & criminaliteit
-- Voertuigsystemen
-- UI / NUI development
-- Logging & security
-- Discord-integraties
-- Website & community tooling
+- Custom FiveM-resources en gameplay-systemen
+- Politie, ambulance, jobs en criminaliteit
+- Voertuigsystemen en UI/NUI
+- Stafftools, logging en beveiliging
+- Discord-bots en integraties
+- Website, recruitment en DevHub
 
----
+## Tech stack
 
-## ⚙️ Onze stack
+| Onderdeel | Technologieën |
+| --- | --- |
+| FiveM | ESX, ox_lib, ox_inventory, ox_target, oxmysql |
+| Frontend | Vue 3, TypeScript, JavaScript, HTML, CSS |
+| Backend | Node.js, Fastify |
+| Database | PostgreSQL, MySQL |
+| Discord | discord.js |
+| Development | Lua, Git, GitHub Actions |
+| Deployment | Docker, Coolify |
 
-Veel van onze resources maken gebruik van:
+## Repositories
 
-`ESX` • `ox_lib` • `ox_inventory` • `ox_target` • `oxmysql`
+Het merendeel van onze repositories is privé en uitsluitend toegankelijk voor het developmentteam.
 
-Daarnaast werken we onder andere met:
+Wij werken met Git, pull requests, code reviews en geautomatiseerde tests om wijzigingen gecontroleerd naar productie te brengen.
 
-`Lua` • `JavaScript` • `HTML` • `CSS` • `SQL`
+Code, assets en resources mogen niet zonder toestemming worden hergebruikt of verspreid.
 
----
+## Community
 
-## 🔒 Private Development
-
-Een groot gedeelte van onze repositories is privé en uitsluitend bedoeld voor het developmentteam van RedLineRP.
-
-Code, assets en resources uit private repositories mogen niet zonder toestemming worden:
-
-- gedeeld;
-- verkocht;
-- opnieuw gepubliceerd;
-- gekopieerd naar andere servers;
-- verspreid buiten het RedLineRP-team.
+Meer weten over RedLine Roleplay? Bezoek onze [website](https://redlineroleplay.nl/).
 
 ---
 
-## 👥 Team
-
-Development wordt beheerd door het **RedLineRP developmentteam**.
-
-Issues, wijzigingen en pull requests worden intern besproken voordat ze naar productie worden gebracht.
-
----
-
-## 🌐 Links
-
-**RedLine Roleplay**  
-🎮 FiveM Community  
-💬 Discord  
-🌐 Website  
-
----
-
-### ❤️ Built with love
+<sub>Developed and maintained by the RedLine development team.</sub>
